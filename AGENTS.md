@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Business facts (address, phone, hours, menu items, prices, reviews) live in `src/lib/site.ts` and `src/lib/menu.ts` and hold only what the café has confirmed; empty values render an "ask us" note. Why: the owner forbids invented details.
+- The home hero's 3D layer is plain three.js (`src/components/site/HeroScene.tsx`), lazy-loaded in the browser over the real photo, unlit materials, pixel ratio capped at 1.5, paused off screen. Why: it must stay smooth and never block the page; read the `3d-game` skill before changing it.
